@@ -451,7 +451,7 @@ const SEMANTIC: [(ColorToken, fn(&mut Tokens) -> &mut Color32); 16] = [
     (ColorToken::LineControlEdge, |t| &mut t.button_border),
     (ColorToken::TextNormal, |t| &mut t.text),
     (ColorToken::TextMuted, |t| &mut t.text_dim),
-    (ColorToken::AccentSolid, |t| &mut t.accent),
+    (ColorToken::AccentIndicator, |t| &mut t.accent),
     (ColorToken::OverlayGrid, |t| &mut t.grid_line),
     (ColorToken::OverlayCaret, |t| &mut t.insertion),
 ];
@@ -663,7 +663,7 @@ mod tests {
             (ColorToken::LineControlEdge, |t| t.button_border),
             (ColorToken::TextNormal, |t| t.text),
             (ColorToken::TextMuted, |t| t.text_dim),
-            (ColorToken::AccentSolid, |t| t.accent),
+            (ColorToken::AccentIndicator, |t| t.accent),
             (ColorToken::OverlayGrid, |t| t.grid_line),
             (ColorToken::OverlayCaret, |t| t.insertion),
         ];
